@@ -3,7 +3,7 @@
 <英文法規名稱>Estate and Gift Tax Act</英文法規名稱>
 <中文法規名稱>遺產及贈與稅法</中文法規名稱>
 <法規網址>https://law.moj.gov.tw/Eng/LawClass/LawAll.aspx?pcode=G0340072</法規網址>
-<最新英文異動日期>20210120</最新英文異動日期>
+<最新英文異動日期>20260911</最新英文異動日期>
 <廢止註記>
 </廢止註記>
 <附件 />
@@ -21,10 +21,11 @@
 12.Amendments to Article 30 promulgated on 1 July, 2015 by Presidential Decree No.10400075361.
 13.Addition of Article 58-2, and amendments to Article 12-1, 13, and 19 promulgated on 10 May, 2017 by Presidential Decree No. 10600056411.
 14.Amendments to Article 51 promulgated on 14 June, 2017 by Presidential Decree No.10600073271.
-15.Article 17 amended and promulgated by Presidential Decree Hua-tzung-Yi No. 11000003471 on January 20, 2021.]]></沿革內容>
+15.Article 17 amended and promulgated by Presidential Decree Hua-tzung-Yi No. 11000003471 on January 20, 2021.
+16.Articles 6, 17-1, 23, 26, 30, 41, and 51 amended and promulgated by Presidential Decree Hua-tzung-Yi No. 11500086661 on September 11, 2026.]]></沿革內容>
 <前言><![CDATA[]]></前言>
 <法規內容>
-  <編章節>   Chapter  1  General</編章節>
+  <編章節>   Chapter 1 General</編章節>
   <條文>
     <條號>Article 1</條號>
     <條文內容><![CDATA[In the event of the death of a Republic of China (hereinafter referred to as R.O.C.) national who habitually resides within the territory of the R.O.C. and leaves property behind, the estate tax shall be levied on all the estate both within and outside the territory of the R.O.C. in accordance with this Act.
@@ -86,11 +87,11 @@ The taxpayer for the preceding three paragraphs shall be the settlor. However, i
   </條文>
   <條文>
     <條號>Article 6</條號>
-    <條文內容><![CDATA[The taxpayers for estate tax are as follows:
-1.If there is an executor of the will, the executor of the will shall be the taxpayer.
-2.If there is no executor of the will, the heirs and legatees shall be the taxpayers.
-3.If there is neither an executor of the will nor heirs, the estate administrator designated according to law shall be the taxpayer.
-If an estate administrator is required to be designated, and within six months from the date of death, no appointment has been reported to the court or if appointment is impossible due to specific reasons, the tax authority may, in accordance with the provisions of the Non-litigation Matters Act, apply to the court for the appointment of an estate administrator.]]></條文內容>
+    <條文內容><![CDATA[The taxpayers for estate tax are the heirs and legatees. If there are no heirs, the estate administrator shall be the taxpayer. Their tax liability shall be limited to the decedent's estate; where the estate has been transferred or destroyed, the tax liability shall be borne based on the market value at the time of the decedent's death.
+If an estate administrator is required to be designated, and within six months from the date following the date of death, no appointment has been reported to the court, or if appointment is impossible due to specific reasons, the tax authority may, in accordance with the provisions of the Family Act, apply to the court for the appointment of an estate administrator.
+For property gifted that is incorporated into the decedent's gross estate for taxation pursuant to Paragraph 1 of Article 15, for the portion of estate tax calculated based on the proportion of each gifted property to the gross estate, the donee shall be the taxpayer, who shall bear the tax liability limited to the gifted property; where the gifted property has been transferred or destroyed, the tax liability shall be borne based on the market value at the time of the decedent's death, and the provisions of Paragraph 1 shall not apply.
+Where there is an executor of a will, such executor may act on behalf of the taxpayers specified in Paragraph 1 and the preceding paragraph to handle matters related to filing estate tax returns, paying estate tax, and applying for recheck.
+For cases where the fact of death occurs from October 28, 2024, until the implementation of the articles amended on August 21, 2026 of this Act, if the spouse of the decedent waives the right to inheritance or forfeits the right to inheritance, the provisions of Paragraph 3 shall apply.]]></條文內容>
   </條文>
   <條文>
     <條號>Article 7</條號>
@@ -161,7 +162,7 @@ The property gifted by the deceased within two years before death is subject to 
 4.Deductions for the deceased’s spouse, direct descendants, parents, brothers and sisters, grandparents, funeral expenses deductions and special deductions for the disabled.
 Before the end of December each year, the MOF shall, in accordance with the provisions of the preceding paragraph, calculate the applicable amounts for inheritance or gift cases occurring in the following year and then announce them. The referred to in the preceding paragraph consumer price index refers to the average consumer price index for the twelve months starting from November of the previous year to the end of October of the current year as announced by the Directorate-General of Budget, Accounting and Statistics of the Executive Yuan.]]></條文內容>
   </條文>
-  <編章節>   Chapter  2  Computation of Estate Tax</編章節>
+  <編章節>   Chapter 2 Computation of Estate Tax</編章節>
   <條文>
     <條號>Article 13</條號>
     <條文內容><![CDATA[Estate tax is based on the gross estate calculated in accordance with the provisions of this Act at the time of death, minus the various deductions stipulated in Articles 17 and 17-1 and the tax exemption stipulated in Article 18. Net taxable estate shall be levied according to the following tax rates:
@@ -224,14 +225,15 @@ If the deceased was an R.O.C. national habitually residing outside the territory
   <條文>
     <條號>Article 17-1</條號>
     <條文內容><![CDATA[If the spouse of the deceased declares the right to claim for the distribution of the remainder of the property under Article 1030-1 of the Civil Code, the taxpayer may apply to the tax authority to deduct it from the gross estate.
-If the taxpayer fails to pay the property in the amount of the claim to the spouse of the deceased within one year from the date of issuance of the tax payment certificate or tax exemption certificate by the tax authority, the tax authority shall, within five years from the day following the expiration of the aforementioned period, recover the outstanding tax for the unpaid portion.]]></條文內容>
+When calculating the deduction amount for the spouse's right to claim for the distribution of the remainder of the property under the preceding paragraph, the gifted property incorporated into the decedent's gross estate for taxation pursuant to Subparagraph 1 of Paragraph 1 of Article 15 shall be deemed as the decedent's existing property.
+If the taxpayer fails to pay the property in the amount of the claim under Article 1030-1 of the Civil Code to the spouse of the deceased within one year from the date of issuance of the tax payment certificate or tax exemption certificate by the tax authority, the tax authority shall, within five years from the date following the expiration of the aforementioned period, recover the outstanding tax for the unpaid portion. The property actually paid by the taxpayer in the amount of the aforementioned claim shall not be the gifted property that has been incorporated into the decedent's gross estate for taxation pursuant to Subparagraph 1 of Paragraph 1 of Article 15 to fulfill such payment obligation.]]></條文內容>
   </條文>
   <條文>
     <條號>Article 18</條號>
     <條文內容><![CDATA[If the deceased was an R.O.C. national habitually residing within the territory of the R.O.C., the tax exemption amount of NT$12,000,000 shall be deducted from the gross estate; this deduction is doubled for military, police, or civil servant who died while performing their duties.
 If the deceased was an R.O.C. national habitually residing outside the territory of the R.O.C. or a non-R.O.C. national, the deduction for tax exemption shall be handled in accordance with the provisions of the preceding paragraph.]]></條文內容>
   </條文>
-  <編章節>   Chapter  3  Computation of Gift Tax</編章節>
+  <編章節>   Chapter 3 Computation of Gift Tax</編章節>
   <條文>
     <條號>Article 19</條號>
     <條文內容><![CDATA[Gift tax is levied on the net amount of the taxable gift based on the total amount of gifts made by the donor each year, after deducting the deductions stipulated in Article 21 and the tax exemption stipulated in Article 22, according to the following tax rates:
@@ -264,12 +266,13 @@ Regarding property donated between spouses and property received from parents up
     <條號>Article 22</條號>
     <條文內容><![CDATA[The taxpayer of gift tax may deduct an exemption of NT$2,200,000 from the total gift amount annually.]]></條文內容>
   </條文>
-  <編章節>   Chapter  4  Tax Collection Procedure</編章節>
-  <編章節>      Section  1  Tax Return and Payment</編章節>
+  <編章節>   Chapter 4 Tax Collection Procedure</編章節>
+  <編章節>      Section 1 Tax Return and Payment</編章節>
   <條文>
     <條號>Article 23</條號>
-    <條文內容><![CDATA[If the deceased leaves property upon death, the taxpayer shall, within six months from the date of the deceased's death, file an estate tax return with the competent tax authority in the jurisdiction where the deceased's household registration is established in accordance with the provisions of this Act. However, if the tax authority applies to the court to appoint an estate administrator in accordance with the second paragraph of Article 6, the calculation shall start from the date when the court appoints the estate administrator.
-If the deceased, who was an R.O.C. national habitually residing outside the territory of the R.O.C. or a non-R.O.C. national, dies leaving property within the territory of the R.O.C., the estate tax return shall be filed with the competent tax authority in the location where the central government of the R.O.C. is situated.]]></條文內容>
+    <條文內容><![CDATA[If the deceased leaves property upon death, the taxpayer shall, within six months from the date following the date of the deceased's death, file an estate tax return with the competent tax authority in the jurisdiction where the deceased's household registration is established in accordance with the provisions of this Act. However, where the tax authority applies to the court for the appointment of an estate administrator pursuant to Paragraph 2 of Article 6, the period shall begin from the date following the date on which the court appoints the estate administrator.
+If the deceased, who was an R.O.C. national habitually residing outside the territory of the R.O.C. or a non-R.O.C. national, dies leaving property within the territory of the R.O.C., the estate tax return shall be filed with the competent tax authority in the location where the central government of the R.O.C. is situated.
+For property determined to belong to the deceased by a final court judgment or an instrument having the same force as a final judgment after the deceased's death, the taxpayer shall file a supplementary estate tax return for such property within six months from the date following the date on which the judgment becomes final or the instrument is executed, and the assessment period shall begin pursuant to Subparagraphs 1 or 2 of Article 22 of the Tax Collection Act, depending on whether the supplementary tax return is filed within the aforementioned period.]]></條文內容>
   </條文>
   <條文>
     <條號>Article 24</條號>
@@ -286,7 +289,7 @@ If the donor is an R.O.C. national habitually residing within the territory of t
   </條文>
   <條文>
     <條號>Article 26</條號>
-    <條文內容><![CDATA[If a taxpayer of estate tax or gift tax has legitimate reasons for being unable to file the tax return by the deadline, they shall apply for an extension in writing before the expiration of the time limit prescribed in the preceding three articles.
+    <條文內容><![CDATA[If a taxpayer of estate tax or gift tax has legitimate reasons for being unable to file the tax return by the deadline, such taxpayer shall apply for an extension in writing before the expiration of the filing period prescribed in this Act.
 The period for applying for an extension in the preceding paragraph is limited to three months. However, in cases of force majeure or other special circumstances, the competent tax authority may determine the extension period based on the actual situation.]]></條文內容>
   </條文>
   <條文>
@@ -305,13 +308,14 @@ The taxpayer may not be exempted from the declaration obligation stipulated in t
   </條文>
   <條文>
     <條號>Article 30</條號>
-    <條文內容><![CDATA[The taxpayer of estate tax or gift tax shall, within two months from the date of receiving the tax payment notice from the tax authority, settle the payable tax; if necessary, taxpayer may apply to the tax authority for a two-month extension within the specified period.
-If the amount of estate tax or gift tax payable exceeds NT$300,000 or more and the taxpayer encounters difficulties in making a lump-sum cash payment, they may, within the tax payment period, apply to the competent tax authority to pay in installments over a period of up to eighteen months, with each installment not exceeding two months apart.
-For those who have applied for installment payments, interest shall be accrued from the day after the payment deadline until the date of payment by the taxpayer, based on the fixed interest rate of one-year term deposit of Postal Saving Fund; in case of interest rate changes, the calculation shall be based on the revised interest rate.
-If the amount of estate tax or gift tax payable exceeds NT$300,000 or more and the taxpayer encounters difficulties in making a lump-sum cash payment, they may, within the tax payment period, apply to offset the insufficient cash payment with taxed property within the territory of the R.O.C. or with tangible assets owned by the taxpayer that are easy to redeem for cash and be preserved. For taxed property within the territory of the R.O.C. that do not easily redeem or preserve, or if the market value at the time of application for offsetting is lower than the value at the time of death or gift, the amount of tax that can be offset shall be limited to the proportion of the value of the property available for offsetting to the total value of the taxable property.
-For undecided cases which occurred prior to the implementation of amendments made on January 12, 2009, the provisions of the preceding three paragraphs shall apply. However, if the provisions before the amendments are more favorable to the taxpayer, the provisions before the amendments shall apply.
+    <條文內容><![CDATA[The taxpayer of estate tax or gift tax shall, within two months from the date following the date of receiving the tax payment notice from the tax authority, settle the payable tax; if necessary, the taxpayer may apply to the tax authority for a two-month extension within the specified period.
+If the taxpayer of estate tax or gift tax encounters difficulties in making a lump-sum cash payment, they may, within the tax payment period, apply to the competent tax authority to pay in installments over a period of up to eighteen months, with each installment not exceeding two months apart; if a taxpayer fails to pay any installment of tax approved to be paid in installments by the due date, the case shall be handled in accordance with Article 27 of the Tax Collection Act.
+For those who have been approved for installment payments, interest shall be accrued daily from the date following the payment deadline until the date of payment by the taxpayer, based on the fixed interest rate on January 1 of each year for a one-year time deposit of Postal Savings, and shall be collected together with the tax.
+If the amount of estate tax or gift tax payable exceeds NT$300,000 or more and the taxpayer encounters difficulties in making a lump-sum cash payment, they may, within the tax payment period, apply to offset the insufficient cash payment with taxed property within the territory of the R.O.C. or with tangible assets owned by the taxpayer that are easy to redeem for cash and be preserved. For taxed property within the territory of the R.O.C. that is not easily redeemed or preserved, or if the market value at the time of application for offsetting is lower than the value at the time of death or gift, the amount of tax that can be offset shall be limited to the proportion of the value of the property available for offsetting to the total value of the taxable property.
+For undecided cases which occurred prior to the implementation of amendments made on August 21, 2026, the provisions of the preceding three paragraphs shall apply. However, if the provisions before the amendments are more favorable to the taxpayer, the provisions before the amendments shall apply.
 The assessment of the value of property for offsetting in the fourth paragraph shall be determined by the MOF.
-For inherited property collectively owned by a joint ownership by the heirs, and if the inherited property is solely owned or held in fractional ownership by the deceased, an application for offsetting may be made with the consent of more than half of the heirs and their proportional shares greater than a half, or with the consent of more than two-thirds of the total proportional shares of the heirs, without being subject to the restriction in Paragraph 3, Article 828 of the Civil Code.]]></條文內容>
+For inherited property collectively owned by a joint ownership by the heirs, and if the inherited property is solely owned or held in fractional ownership by the deceased, an application for offsetting or payment with the deposit at financial institutions left by the deceased may be made with the consent of more than half of the heirs and their proportional shares greater than a half, or with the consent of more than two-thirds of the total proportional shares of the heirs, without being subject to the restriction in Paragraph 3 of Article 828 of the Civil Code; however, cases in which the tax amount payable offset or paid by the donee as the taxpayer pursuant to Paragraph 3 of Article 6 shall not apply.
+Where estate tax or gift tax is approved for extension, payment in installments, or lump-sum payment in accordance with Paragraph 1 or Paragraph 2, the period of tax collection shall commence from the date following the expiration date of the altered period for tax payment.]]></條文內容>
   </條文>
   <條文>
     <條號>Article 31</條號>
@@ -325,7 +329,7 @@ For inherited property collectively owned by a joint ownership by the heirs, and
     <條號>Article 33</條號>
     <條文內容><![CDATA[The tax authorities shall conduct an investigation immediately upon discovering that the taxpayer of estate tax or gift tax has violated the provisions of Article 23 or Article 24 by failing to file an estate tax or gift tax return within the prescribed time limit, or by failing to apply for an extension of the filing deadline in accordance with Article 26. Within the period specified in Article 29, the tax authorities shall determine the amount of tax payable, notify the taxpayer of the obligation to pay within the deadline specified in Article 30.]]></條文內容>
   </條文>
-  <編章節>      Section  2</編章節>
+  <編章節>      Section 2</編章節>
   <條文>
     <條號>Article 34</條號>
     <條文內容><![CDATA[(deleted)]]></條文內容>
@@ -338,7 +342,7 @@ For inherited property collectively owned by a joint ownership by the heirs, and
     <條號>Article 36</條號>
     <條文內容><![CDATA[(deleted)]]></條文內容>
   </條文>
-  <編章節>      Section  3  Investigation and Reporting</編章節>
+  <編章節>      Section 3 Investigation and Reporting</編章節>
   <條文>
     <條號>Article 37</條號>
     <條文內容><![CDATA[After the household registration authority accepts the registration of death, it shall promptly transmit a copy of the death registration to the tax authorities.]]></條文內容>
@@ -357,7 +361,7 @@ For inherited property collectively owned by a joint ownership by the heirs, and
   </條文>
   <條文>
     <條號>Article 41</條號>
-    <條文內容><![CDATA[After the taxpayer responsible for estate tax or gift tax has paid the full amount of tax due, fines, and accrued belated surcharges and interest, the competent tax authority shall issue a certificate of tax payment. If it is determined that no tax is due, a certificate of tax exemption shall be issued. If there are special reasons requiring the transfer of property ownership before the tax is fully paid, the taxpayer may provide a definitive guarantee for tax payment and apply to the competent tax authority for a certificate of consent to transfer.
+    <條文內容><![CDATA[After the taxpayer responsible for estate tax or gift tax has paid the full amount of tax due, fines, and accrued belated surcharges and interest, the competent tax authority shall issue a certificate of tax payment. If it is determined that no tax is due, a certificate of tax exemption shall be issued. If there are special reasons requiring the transfer of property ownership before the tax is fully paid, the taxpayer may provide a definitive guarantee for tax payment, or agree to create a mortgage on taxable real estate that meets the requirements of Article 11-1 of the Tax Collection Act to the tax authority, and apply to the competent tax authority for a certificate of consent to transfer.
 According to the provisions of Article 16, property that is excluded from the gross estate, or according to the provisions of Article 20, property that is excluded from the total gifts, upon the taxpayer's application, the tax authority shall issue a certificate of exclusion from the gross estate or a certificate of exclusion from the total gifts.]]></條文內容>
   </條文>
   <條文>
@@ -368,7 +372,7 @@ According to the provisions of Article 16, property that is excluded from the gr
     <條號>Article 42</條號>
     <條文內容><![CDATA[When land administration authorities and other government agencies, or public and private enterprises, handle the transfer registration of property inherited or gifted, they shall notify the parties involved to provide a copy of the tax payment certificate, tax exemption certificate, certificate of exclusion from the gross estate, certificate of exclusion from the total gifts, or certificate of consent to transfer, as issued by the tax authority. If these documents cannot be provided, the transfer registration shall not be processed.]]></條文內容>
   </條文>
-  <編章節>   Chapter  5  Penalty</編章節>
+  <編章節>   Chapter 5 Penalty</編章節>
   <條文>
     <條號>Article 43</條號>
     <條文內容><![CDATA[Reports or accusations against taxpayers and other related persons for underreporting, failing to report, concealing, or intentionally evading taxes through false or fraudulent means, or for assisting others in tax evasion, if verified to be true, the competent tax authority shall reward the informant with a portion of the fine collected and shall keep the informant's identity confidential.]]></條文內容>
@@ -403,8 +407,8 @@ According to the provisions of Article 16, property that is excluded from the gr
   </條文>
   <條文>
     <條號>Article 51</條號>
-    <條文內容><![CDATA[If a taxpayer fails to pay the assessed estate tax or gift tax within the period specified in Article 30, a belated surcharges of 1% of the tax due shall be imposed for every two days of delay. If payment is not made within 30 days, the competent tax authority shall refer the case for compulsory execution. However, if the failure to pay within the legal period is due to force majeure or reasons not attributable to the taxpayer, and the taxpayer provides concrete evidence and applies for an extension or installment payment within ten days after the cause ceases, and the application is approved, the belated surcharges shall be waived.
-The tax due in the preceding paragraph shall accrue daily interest from the day following the expiration of the payment period until the day of payment, at the fixed interest rate for one-year fixed deposit of postal savings, and shall be collected together with the tax.]]></條文內容>
+    <條文內容><![CDATA[If a taxpayer fails to pay the assessed estate tax or gift tax within the period prescribed in Article 30, belated surcharges shall be imposed. However, if the taxpayer is unable to apply for an extension or installment payment within the period prescribed in Article 30 due to force majeure or causes not attributable to the taxpayer, the taxpayer may, within ten days after the cause ceases to exist, submit concrete evidence to apply to the tax authority for restoration to original status and simultaneously make up the application for extension or installment payment; upon approval, the belated surcharges shall be waived.
+The tax due in the preceding paragraph shall accrue daily interest from the date following the expiration of the delinquency period until the date of payment by the taxpayer, at the fixed interest rate on January 1 of each year for a one-year time deposit of Postal Savings, and shall be collected together with the tax.]]></條文內容>
   </條文>
   <條文>
     <條號>Article 52</條號>
@@ -414,7 +418,7 @@ The tax due in the preceding paragraph shall accrue daily interest from the day 
     <條號>Article 53</條號>
     <條文內容><![CDATA[(deleted)]]></條文內容>
   </條文>
-  <編章節>   Chapter  6  Supplemental Provisions</編章節>
+  <編章節>   Chapter 6 Supplemental Provisions</編章節>
   <條文>
     <條號>Article 54</條號>
     <條文內容><![CDATA[(deleted)]]></條文內容>
